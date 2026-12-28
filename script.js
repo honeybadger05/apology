@@ -7,8 +7,8 @@ const MESSAGES = [
   "And that I only want other things but that's not true.",
   "You matter so much to me.",
   "I want to and will do better.",
-  "I won't let you find rando mofosn, ur mine.",
-  "Will you forgive me?"
+  "I won't let you find rando mofos, ur mine I can't let you go.",
+  "I need you in my life. Will you forgive me?"
 ];
 
 const $ = (id) => document.getElementById(id);
@@ -54,6 +54,9 @@ function updateMessage() {
 }
 
 function startLetter() {
+  const music = $("bg-music");
+music.volume = 0.35;
+music.play();
   $("envelope").classList.add("open");
   $("open-button").disabled = true;
   setTimeout(() => {
